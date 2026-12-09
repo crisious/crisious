@@ -2,7 +2,7 @@
 
 **게임 개발 · XR · 멀티에이전트 AI**
 
-게임의 전투와 XR 인터랙션을 구현하고, 여러 AI 에이전트가 협업하는 워크플로를 설계합니다.
+게임 전투와 XR 인터랙션을 구현하고, AI 에이전트가 협업하는 워크플로를 설계합니다.
 
 *Against All Odds* · 서울 · 성균관대학교
 
@@ -20,7 +20,7 @@ PC 웹 브라우저용 실시간 반자동 전투 RPG입니다. 마지막 기억
 
 선수를 영입하고 라인업을 짜서 자동 경기를 지휘하는 전략 야구 게임입니다.
 
-[KINGDOM NINE 웹 미리보기](https://crisious.github.io/kingdom-baseball-site/) · [미리보기 저장소](https://github.com/crisious/kingdom-baseball-site)
+[웹 미리보기](https://crisious.github.io/kingdom-baseball-site/) · [미리보기 저장소](https://github.com/crisious/kingdom-baseball-site)
 
 ### Aeterna Team Bot
 
