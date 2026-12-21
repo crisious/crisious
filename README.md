@@ -1,5 +1,7 @@
 # 정영준 · Crisious
 
+**한국어** · [English](README.en.md) · [中文](README.zh-CN.md) · [日本語](README.ja.md)
+
 **게임 개발 · XR · 멀티에이전트 AI**
 
 게임 전투와 XR 인터랙션을 구현하고, AI 에이전트가 협업하는 워크플로를 설계합니다.
