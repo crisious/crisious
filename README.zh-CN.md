@@ -12,7 +12,7 @@
 
 ## 职业经历与技术方向
 
-- **Metacle** — 开发团队负责人（2022 年 11 月至今）。工业 3D 设计自动化、仿真与 AI 应用软件。
+- **[Metacle](https://meta-cle.co.kr/main/index.html#0)** — 开发团队负责人（2022 年 11 月至今）。工业 3D 设计自动化、仿真与 AI 应用软件。
 - **檀国大学（Dankook University）** — 前特聘教授（Visiting Professor）。教授基于 Unity/C# 的 XR 综合设计及医疗仿真项目实践。[XR 综合设计课程](https://www.biocoss.ac.kr/index.do?majrCd=1000000002&menuId=MENU_001001000000000&operAcplCd=OPE0000296&view=detail) · [K-MOOC 课程](https://www.kmooc.kr/view/course/detail/14361)
 - **团队荣誉** — Metacle 的 GenPlant AI 获得 2026 AI Champion 普通赛道第二名及韩国科学技术信息通信部长官奖。[公开报道](https://www.kingospring.com/36/?bmode=view&idx=177029578)
 
