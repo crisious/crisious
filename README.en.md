@@ -22,6 +22,8 @@ I have been building game clients and real-time 3D software since 2006. I have l
   <img src="https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white" alt="WebAssembly">
   <img src="https://img.shields.io/badge/OpenXR%20%C2%B7%20VR%20%C2%B7%20AR-0F766E?style=flat-square" alt="OpenXR · VR · AR">
   <img src="https://img.shields.io/badge/Claude%20%C2%B7%20MCP-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude · MCP">
+  <a href="https://openai.com/codex/"><img src="https://img.shields.io/badge/OpenAI%20Codex-111827?style=flat-square" alt="OpenAI Codex"></a>
+  <a href="https://antigravity.google/"><img src="https://img.shields.io/badge/Google%20Antigravity-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google Antigravity"></a>
 </p>
 
 ## Career Highlights
@@ -52,7 +54,7 @@ I have been building game clients and real-time 3D software since 2006. I have l
 
 ## Featured Projects
 
-### Content
+### Content · Games & Creative Media
 
 Games and web fiction platforms I designed and built.
 
@@ -80,9 +82,9 @@ A personal web-novel and webtoon platform where you draft manuscripts in a brows
 
 [Open Site](https://crisious.github.io/novels_toons/) · [novels_toons Repository](https://github.com/crisious/novels_toons)
 
-### Industry
+### Industry · Design & Engineering
 
-Tools for design automation and AI-assisted team workflows.
+Industrial engineering tools for CAD, 3D modeling, MEP design automation, and quantity takeoff.
 
 #### PlanBOM
 
@@ -90,14 +92,26 @@ A modeling and bill-of-materials (BOM) tool for mechanical, electrical, and plum
 
 [PlanBOM Repository](https://github.com/crisious/planbom)
 
+### AI & Development Tools
+
+Tools for AI-agent collaboration, data analysis, and developer productivity.
+
 #### Aeterna Team Bot
 
 A Discord bot that splits design, engineering, QA, and security tasks across specialized AI personas. `TypeScript` · `Claude` · `GPT` · `Gemini`
 
-## Tools & Experiments
+#### LoL Replay Coach
 
-- [LoL Replay Coach](https://github.com/crisious/Web_LOL_Banpick) · A League of Legends match coaching dashboard where Claude and Codex split replay analysis
-- [FastAPI Webapp Starter](https://github.com/crisious/fastapi-webapp) · A zero-build FastAPI + React starter template
+A League of Legends match coaching dashboard where Claude and Codex split replay analysis
+
+[LoL Replay Coach](https://github.com/crisious/Web_LOL_Banpick)
+
+#### FastAPI Webapp Starter
+
+A zero-build FastAPI + React starter template
+
+[FastAPI Webapp Starter](https://github.com/crisious/fastapi-webapp)
+
 
 ## Dev Notes
 
@@ -110,5 +124,6 @@ A Discord bot that splits design, engineering, QA, and security tasks across spe
 - **Languages** C# · C++ · TypeScript · Rust · Lua
 - **XR** OpenXR · AR · VR · MR · sensor integration
 - **AI** MCP · Claude · GPT · Gemini · RAG
+- **AI Development Tools** OpenAI Codex · Google Antigravity
 - **Industrial & Simulation** 3D visualization · CAD · design automation · BOM
 - **Engineering** Engine optimization · performance profiling · dev tools · build automation · automated testing · CI/CD
