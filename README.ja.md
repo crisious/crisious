@@ -12,7 +12,7 @@
 
 ## 経歴と技術分野
 
-- **Metacle** — 開発チームリーダー（2022 年 11 月〜現在）。産業用 3D 設計自動化、シミュレーション、AI 応用ソフトウェア。
+- **[Metacle](https://meta-cle.co.kr/main/index.html#0)** — 開発チームリーダー（2022 年 11 月〜現在）。産業用 3D 設計自動化、シミュレーション、AI 応用ソフトウェア。
 - **檀国大学校（Dankook University）** — 元招聘教授（Visiting Professor）。Unity/C# を用いた XR キャップストーンと医療シミュレーションのプロジェクト実習を指導。[XR キャップストーン設計](https://www.biocoss.ac.kr/index.do?majrCd=1000000002&menuId=MENU_001001000000000&operAcplCd=OPE0000296&view=detail) · [K-MOOC 講座](https://www.kmooc.kr/view/course/detail/14361)
 - **チームの受賞** — Metacle の GenPlant AI が 2026 AI Champion 一般部門 2 位、韓国科学技術情報通信部長官賞を受賞。[公開発表](https://www.kingospring.com/36/?bmode=view&idx=177029578)
 
