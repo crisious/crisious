@@ -1,20 +1,54 @@
+<p align="center">
+  <img src="assets/profile-banner.svg" alt="以线框 3D 方块和管线布线表现实时 3D、XR 与工业 AI 的横幅" width="100%">
+</p>
+
 # Jeong Youngjun · Crisious
 
 [한국어](README.md) · [English](README.en.md) · **中文** · [日本語](README.ja.md)
 
 **开发团队负责人 · 工业 AI · 实时 3D/XR · 游戏开发**
 
-自 2006 年起，我一直从事游戏客户端与实时 3D 软件开发。目前在 Metacle 担任开发团队负责人，专注工业设计自动化、仿真与 AI 应用软件；个人项目涵盖游戏开发与多智能体协作工作流。
+自 2006 年起，我一直从事游戏客户端与实时 3D 软件开发，曾主导 Unity·Unreal 游戏、VR 医疗仿真以及传感器联动的 VR 室内骑行游戏的开发。目前在 Metacle 担任开发团队负责人，专注工业设计自动化、仿真与 AI 应用软件；个人项目涵盖游戏开发与多智能体协作工作流。
 
-*Against All Odds* · 首尔 · 成均馆大学
+*Against All Odds* · 首尔 · 成均馆大学 信息通信工程硕士
 
-![通向蓝色光芒传送门的夜色山路](assets/profile-banner.jpg)
+<p>
+  <img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white" alt="Unity">
+  <img src="https://img.shields.io/badge/Unreal%20Engine-0E1128?style=flat-square&logo=unrealengine&logoColor=white" alt="Unreal Engine">
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#">
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white" alt="WebAssembly">
+  <img src="https://img.shields.io/badge/OpenXR%20%C2%B7%20VR%20%C2%B7%20AR-0F766E?style=flat-square" alt="OpenXR · VR · AR">
+  <img src="https://img.shields.io/badge/Claude%20%C2%B7%20MCP-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude · MCP">
+</p>
 
-## 职业经历与技术方向
+## 职业亮点
 
-- **[Metacle](https://meta-cle.co.kr/main/index.html#0)** — 开发团队负责人（2022 年 11 月至今）。工业 3D 设计自动化、仿真与 AI 应用软件。
-- **檀国大学（Dankook University）** — 前特聘教授（Visiting Professor）。教授基于 Unity/C# 的 XR 综合设计及医疗仿真项目实践。[XR 综合设计课程](https://www.biocoss.ac.kr/index.do?majrCd=1000000002&menuId=MENU_001001000000000&operAcplCd=OPE0000296&view=detail) · [K-MOOC 课程](https://www.kmooc.kr/view/course/detail/14361)
+- **[Metacle](https://meta-cle.co.kr/main/index.html#0)** — 开发团队负责人（2022 年 11 月至今）。工业 3D 设计自动化、仿真与 AI 应用软件。负责将需求整理为技术规格，并完善 3D 可视化、设计规则、布线与 API 验证流程以及 AI 辅助开发环境。
 - **团队荣誉** — Metacle 的 GenPlant AI 获得 2026 AI Champion 普通赛道第二名及韩国科学技术信息通信部长官奖。[公开报道](https://www.kingospring.com/36/?bmode=view&idx=177029578)
+- **Newbase（뉴베이스）** — Client Lead。主导基于 Unity·VR 的虚拟医疗仿真程序 [Medicrew](https://medicrew.me/) 的开发。Newbase 荣获 2022 Unity Korea Awards Industry 类别“最佳沉浸（Best Immersive）奖”。
+- **VirtualTech（버추얼테크）** — 客户端团队负责人。主导开发通过踏频传感器与 PC 通信实现 VR 体验的室内骑行游戏。
+- **檀国大学（Dankook University）** — 前特聘教授（Visiting Professor）。教授基于 Unity/C# 的 XR 综合设计及医疗仿真项目实践。[XR 综合设计课程](https://www.biocoss.ac.kr/index.do?majrCd=1000000002&menuId=MENU_001001000000000&operAcplCd=OPE0000296&view=detail) · [K-MOOC 课程](https://www.kmooc.kr/view/course/detail/14361)
+- **发行与带队** — 发行过 PC、移动与 VR 游戏，先后担任 XPlanet、Entrance、VirtualTech 客户端团队负责人及 Newbase Client Lead，现带领开发团队。曾亲自演示 2007 年 G-STAR 参展版本。
+
+## 工作经历
+
+| 时间 | 公司 · 职位 | 主要工作 |
+|---|---|---|
+| 2022 – 至今 | Metacle · 开发团队负责人 | 工业 3D 设计自动化、仿真与 AI 应用软件 |
+| 2024 – 2025 | 檀国大学 · 特聘教授 | 生物健康课程 XR 综合设计、医疗仿真项目指导 |
+| 2022 | Newbase · Client Lead | 主导 Unity·VR 医疗仿真 Medicrew 开发，XR 医疗教育、VR 护理仿真 |
+| 2021 | VirtualTech · 客户端团队负责人 | 主导传感器联动 VR 室内骑行游戏开发，VR 居家健身，组建开发团队 |
+| 2020 – 2021 | Entrance · 客户端团队负责人 | DK Mobile 开发与上线，资源与构建优化，资产自动化工具 |
+| 2019 – 2020 | Astorm（에이스톰）· 客户端开发 | Unreal Engine 4 移动端内容与 HUD，引擎升级，iOS·Android 构建 |
+| 2018 – 2019 | XPlanet（엑스플레닛）· 客户端团队负责人 | Snack World Versus 客户端与上线，IL2CPP 升级，内存与帧率优化 |
+| 2017 – 2018 | OneImmerse · 客户端 | Lodian VR RPG 内容、BehaviorTree AI 与性能优化，VR 羽毛球游戏 |
+| 2011 – 2016 | Eyedentity Games · 客户端 | Dungeon Striker 引擎优化、自动构建与补丁，Dragon Nest Legend AI、UI 与 SDK 接入 |
+| 2008 – 2011 | Mountville（마운트빌）· 客户端 | Keroro Online 内容、镜头、特效与着色器，角色工具 |
+| 2007 – 2008 | GPAX · 客户端开发 | DeadSix 飞行射击客户端，地形渲染优化，G-STAR 2007 演示版本 |
+| 2006 – 2007 | NSA Entertainment · 客户端 | 在线社交游戏客户端，服务器框架与套接字通信 |
 
 ## 代表项目
 
@@ -65,8 +99,8 @@
 ## 技术栈
 
 - **游戏引擎** Unity · Unreal Engine · Godot
-- **编程语言** TypeScript · C# · C++ · Rust
-- **XR** OpenXR · AR · VR · MR
-- **AI** MCP · Claude · GPT · Gemini
+- **语言** C# · C++ · TypeScript · Rust · Lua
+- **XR** OpenXR · AR · VR · MR · 传感器集成
+- **AI** MCP · Claude · GPT · Gemini · RAG
 - **工业与仿真** 3D 可视化 · CAD · 设计自动化 · BOM
-- **开发工作流** 多智能体协作 · RAG · 自动化测试 · CI/CD
+- **工程** 引擎优化 · 性能分析 · 开发工具 · 构建自动化 · 自动化测试 · CI/CD
