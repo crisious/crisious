@@ -22,6 +22,8 @@
   <img src="https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white" alt="WebAssembly">
   <img src="https://img.shields.io/badge/OpenXR%20%C2%B7%20VR%20%C2%B7%20AR-0F766E?style=flat-square" alt="OpenXR · VR · AR">
   <img src="https://img.shields.io/badge/Claude%20%C2%B7%20MCP-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude · MCP">
+  <a href="https://openai.com/codex/"><img src="https://img.shields.io/badge/OpenAI%20Codex-111827?style=flat-square" alt="OpenAI Codex"></a>
+  <a href="https://antigravity.google/"><img src="https://img.shields.io/badge/Google%20Antigravity-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google Antigravity"></a>
 </p>
 
 ## 커리어 하이라이트
@@ -52,7 +54,7 @@
 
 ## 대표 프로젝트
 
-### 컨텐츠 분야
+### 콘텐츠 분야 · 게임 및 창작
 
 게임과 웹소설·웹툰처럼 직접 기획하고 개발한 콘텐츠입니다.
 
@@ -80,9 +82,9 @@ PC 웹 브라우저용 실시간 반자동 전투 RPG입니다. 마지막 기억
 
 [사이트 열기](https://crisious.github.io/novels_toons/) · [novels_toons 저장소](https://github.com/crisious/novels_toons)
 
-### 산업 분야
+### 산업 분야 · 설계 및 엔지니어링
 
-설계 자동화와 AI 협업처럼 실무 생산성을 위한 도구입니다.
+CAD·3D 모델링, 설비 설계 자동화 및 물량 산출을 위한 산업 엔지니어링 도구입니다.
 
 #### PlanBOM
 
@@ -90,14 +92,26 @@ PC 웹 브라우저용 실시간 반자동 전투 RPG입니다. 마지막 기억
 
 [PlanBOM 저장소](https://github.com/crisious/planbom)
 
+### AI 및 개발 도구
+
+AI 에이전트 협업, 데이터 분석 및 개발 생산성을 위한 도구입니다.
+
 #### Aeterna Team Bot
 
 기획·개발·QA·보안 작업을 AI 페르소나별로 나누는 Discord 봇입니다. `TypeScript` · `Claude` · `GPT` · `Gemini`
 
-## 도구와 실험
+#### LoL Replay Coach
 
-- [LoL Replay Coach](https://github.com/crisious/Web_LOL_Banpick) · 리그 오브 레전드 경기 기록을 Claude와 Codex가 나눠 분석하는 코칭 대시보드
-- [FastAPI 웹앱 스타터](https://github.com/crisious/fastapi-webapp) · 빌드 없이 쓰는 FastAPI + React 시작 템플릿
+리그 오브 레전드 경기 기록을 Claude와 Codex가 나눠 분석하는 코칭 대시보드
+
+[LoL Replay Coach](https://github.com/crisious/Web_LOL_Banpick)
+
+#### FastAPI 웹앱 스타터
+
+빌드 없이 쓰는 FastAPI + React 시작 템플릿
+
+[FastAPI 웹앱 스타터](https://github.com/crisious/fastapi-webapp)
+
 
 ## 개발 기록
 
@@ -110,5 +124,6 @@ PC 웹 브라우저용 실시간 반자동 전투 RPG입니다. 마지막 기억
 - **언어** C# · C++ · TypeScript · Rust · Lua
 - **XR** OpenXR · AR · VR · MR · 센서 연동
 - **AI** MCP · Claude · GPT · Gemini · RAG
+- **AI 개발 도구** OpenAI Codex · Google Antigravity
 - **산업·시뮬레이션** 3D 시각화 · CAD · 설계 자동화 · BOM
 - **엔지니어링** 엔진 최적화 · 성능 프로파일링 · 개발 도구 · 빌드 자동화 · 자동 테스트 · CI/CD
