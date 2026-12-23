@@ -22,6 +22,8 @@
   <img src="https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white" alt="WebAssembly">
   <img src="https://img.shields.io/badge/OpenXR%20%C2%B7%20VR%20%C2%B7%20AR-0F766E?style=flat-square" alt="OpenXR · VR · AR">
   <img src="https://img.shields.io/badge/Claude%20%C2%B7%20MCP-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude · MCP">
+  <a href="https://openai.com/codex/"><img src="https://img.shields.io/badge/OpenAI%20Codex-111827?style=flat-square" alt="OpenAI Codex"></a>
+  <a href="https://antigravity.google/"><img src="https://img.shields.io/badge/Google%20Antigravity-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google Antigravity"></a>
 </p>
 
 ## 职业亮点
@@ -52,7 +54,7 @@
 
 ## 代表项目
 
-### 内容领域
+### 内容领域 · 游戏与创作
 
 亲自策划并开发的游戏与网络小说·网络漫画内容。
 
@@ -80,9 +82,9 @@
 
 [访问网站](https://crisious.github.io/novels_toons/) · [novels_toons 仓库](https://github.com/crisious/novels_toons)
 
-### 产业领域
+### 产业领域 · 设计与工程
 
-面向设计自动化与 AI 协作等实际工作效率的工具。
+面向 CAD、三维建模、机电设计自动化及工程量计算的工业工程工具。
 
 #### PlanBOM
 
@@ -90,14 +92,26 @@
 
 [PlanBOM 仓库](https://github.com/crisious/planbom)
 
+### AI 与开发工具
+
+面向 AI 智能体协作、数据分析与开发效率的工具。
+
 #### Aeterna Team Bot
 
 将策划、开发、QA 与安全任务分配给不同 AI 角色协作执行的 Discord 机器人。`TypeScript` · `Claude` · `GPT` · `Gemini`
 
-## 工具与实验
+#### LoL Replay Coach
 
-- [LoL Replay Coach](https://github.com/crisious/Web_LOL_Banpick) · 由 Claude 与 Codex 分工分析《英雄联盟》对局记录的教练仪表盘
-- [FastAPI Webapp Starter](https://github.com/crisious/fastapi-webapp) · 无需构建步骤的 FastAPI + React 启动模板
+由 Claude 与 Codex 分工分析《英雄联盟》对局记录的教练仪表盘
+
+[LoL Replay Coach](https://github.com/crisious/Web_LOL_Banpick)
+
+#### FastAPI Webapp Starter
+
+无需构建步骤的 FastAPI + React 启动模板
+
+[FastAPI Webapp Starter](https://github.com/crisious/fastapi-webapp)
+
 
 ## 开发笔记
 
@@ -110,5 +124,6 @@
 - **语言** C# · C++ · TypeScript · Rust · Lua
 - **XR** OpenXR · AR · VR · MR · 传感器集成
 - **AI** MCP · Claude · GPT · Gemini · RAG
+- **AI 开发工具** OpenAI Codex · Google Antigravity
 - **工业与仿真** 3D 可视化 · CAD · 设计自动化 · BOM
 - **工程** 引擎优化 · 性能分析 · 开发工具 · 构建自动化 · 自动化测试 · CI/CD
