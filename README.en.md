@@ -52,37 +52,45 @@ I have been building game clients and real-time 3D software since 2006. I have l
 
 ## Featured Projects
 
-### PlanBOM
+### Content
 
-A modeling and bill-of-materials (BOM) tool for mechanical, electrical, and plumbing (MEP) systems, with 2D/3D views, DWG/DXF underlays, CSV export, a Rust desktop app, and a single-file web edition. `Rust` · `egui` · `WebAssembly`
+Games and web fiction platforms I designed and built.
 
-[PlanBOM Repository](https://github.com/crisious/planbom)
-
-### Aeterna Chronicle
+#### Aeterna Chronicle
 
 A real-time semi-auto combat RPG for PC web browsers, following the last Memory Weaver on a journey to recover forgotten memories. `TypeScript` · `Phaser`
 
 [Aeterna Chronicle Repository](https://github.com/crisious/aeterna-chronicle-web)
 
-### Diamond Girls League
+#### Diamond Girls League
 
 An idle baseball club management simulation where you take over an expansion team, scout player cards, and climb a 10-tier promotion-and-relegation league. Features 3,617 illustrated player cards, 286 coaching staff entries, and 300 cheering squad entries. `Rust` · `WebAssembly`
 
 [Play on Web](https://crisious.github.io/dia-girls-league-site/) · [dia-girls-league-site Repository](https://github.com/crisious/dia-girls-league-site)
 
-### Leaf Island Online
+#### Leaf Island Online
 
 A browser-based multiplayer island-life game where you fish, gather resources, and decorate your home—expanded with farm story quests, seasonal festivals, and desert arena spectating.
 
 [Play on Web](https://crisious.github.io/everyfarm/) · [everyfarm Repository](https://github.com/crisious/everyfarm)
 
-### Novels&Toons
+#### Novels&Toons
 
 A personal web-novel and webtoon platform where you draft manuscripts in a browser studio, polish spelling, and publish directly.
 
 [Open Site](https://crisious.github.io/novels_toons/) · [novels_toons Repository](https://github.com/crisious/novels_toons)
 
-### Aeterna Team Bot
+### Industry
+
+Tools for design automation and AI-assisted team workflows.
+
+#### PlanBOM
+
+A modeling and bill-of-materials (BOM) tool for mechanical, electrical, and plumbing (MEP) systems, with 2D/3D views, DWG/DXF underlays, CSV export, a Rust desktop app, and a single-file web edition. `Rust` · `egui` · `WebAssembly`
+
+[PlanBOM Repository](https://github.com/crisious/planbom)
+
+#### Aeterna Team Bot
 
 A Discord bot that splits design, engineering, QA, and security tasks across specialized AI personas. `TypeScript` · `Claude` · `GPT` · `Gemini`
 

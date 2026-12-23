@@ -52,37 +52,45 @@
 
 ## 主なプロジェクト
 
-### PlanBOM
+### コンテンツ分野
 
-建築設備（MEP）の平面・3D 作図と部品表（BOM）生成ツール。DWG/DXF アンダーレイ、CSV 出力、Rust デスクトップアプリ、単一 HTML の Web 版を提供します。`Rust` · `egui` · `WebAssembly`
+自ら企画・開発したゲームや Web 小説・Webtoon のコンテンツです。
 
-[PlanBOM リポジトリ](https://github.com/crisious/planbom)
-
-### エテルナ・クロニクル · Aeterna Chronicle
+#### エテルナ・クロニクル · Aeterna Chronicle
 
 PC ウェブブラウザ向けのリアルタイム半自動バトル RPG です。最後の記憶術師が失われた記憶を取り戻す旅を描きます。`TypeScript` · `Phaser`
 
 [Aeterna Chronicle リポジトリ](https://github.com/crisious/aeterna-chronicle-web)
 
-### ダイヤモンド・ガールズ・リーグ · Diamond Girls League
+#### ダイヤモンド・ガールズ・リーグ · Diamond Girls League
 
 新設球団の監督となり、選手カードをスカウトして 10 段階の昇降格リーグ頂点を目指す放置型プロ野球球団経営シミュレーションです。イラスト付き選手カード 3,617 枚、コーチングスタッフ 286 種、応援団 300 種を収録しています。`Rust` · `WebAssembly`
 
 [ブラウザでプレイ](https://crisious.github.io/dia-girls-league-site/) · [dia-girls-league-site リポジトリ](https://github.com/crisious/dia-girls-league-site)
 
-### 木の葉の島物語 · Leaf Island Online
+#### 木の葉の島物語 · Leaf Island Online
 
 釣りや採集、ハウジングを楽しめるブラウザベースのマルチプレイヤー島暮らしゲームです。農場ストーリークエスト、季節の祭り、砂漠闘技場の観戦機能を備えています。
 
 [ブラウザでプレイ](https://crisious.github.io/everyfarm/) · [everyfarm リポジトリ](https://github.com/crisious/everyfarm)
 
-### Novels&Toons
+#### Novels&Toons
 
 ブラウザ上の執筆室で原稿を書き、表記を整えてそのまま連載できる個人向けウェブ小説・ウェブトゥーンサイトです。
 
 [サイトを開く](https://crisious.github.io/novels_toons/) · [novels_toons リポジトリ](https://github.com/crisious/novels_toons)
 
-### Aeterna Team Bot
+### 産業分野
+
+設計自動化や AI 協働など、実務の生産性を高めるツールです。
+
+#### PlanBOM
+
+建築設備（MEP）の平面・3D 作図と部品表（BOM）生成ツール。DWG/DXF アンダーレイ、CSV 出力、Rust デスクトップアプリ、単一 HTML の Web 版を提供します。`Rust` · `egui` · `WebAssembly`
+
+[PlanBOM リポジトリ](https://github.com/crisious/planbom)
+
+#### Aeterna Team Bot
 
 企画・開発・QA・セキュリティの各業務を AI ペルソナごとに分担させる Discord ボットです。`TypeScript` · `Claude` · `GPT` · `Gemini`
 

@@ -52,37 +52,45 @@
 
 ## 代表项目
 
-### PlanBOM
+### 内容领域
 
-面向机电（MEP）系统的二维/三维建模与物料清单（BOM）工具，支持 DWG/DXF 底图、CSV 导出、Rust 桌面应用及单文件网页版本。`Rust` · `egui` · `WebAssembly`
+亲自策划并开发的游戏与网络小说·网络漫画内容。
 
-[PlanBOM 仓库](https://github.com/crisious/planbom)
-
-### 永恒编年史 · Aeterna Chronicle
+#### 永恒编年史 · Aeterna Chronicle
 
 面向 PC 网页浏览器的实时半自动战斗 RPG，讲述最后一位记忆术士寻回遗忘记忆的旅程。`TypeScript` · `Phaser`
 
 [Aeterna Chronicle 仓库](https://github.com/crisious/aeterna-chronicle-web)
 
-### 钻石少女联盟 · Diamond Girls League
+#### 钻石少女联盟 · Diamond Girls League
 
 一款放置类职业棒球俱乐部经营模拟游戏。作为新成立球队的主教练，招募球员卡牌并向 10 级升降级联赛的巅峰发起挑战，收录 3,617 张球员插画卡牌、286 种教练组成员和 300 种啦啦队成员。`Rust` · `WebAssembly`
 
 [网页版试玩](https://crisious.github.io/dia-girls-league-site/) · [dia-girls-league-site 仓库](https://github.com/crisious/dia-girls-league-site)
 
-### 树叶岛物语 · Leaf Island Online
+#### 树叶岛物语 · Leaf Island Online
 
 基于浏览器的多人海岛生活游戏，可体验钓鱼、采集与房屋装扮，并加入了农场剧情任务、季节庆典与沙漠竞技场观战玩法。
 
 [网页版试玩](https://crisious.github.io/everyfarm/) · [everyfarm 仓库](https://github.com/crisious/everyfarm)
 
-### Novels&Toons
+#### Novels&Toons
 
 个人网络小说与条漫连载平台，可在浏览器写作室中撰写文稿、校对拼写并直接发布连载。
 
 [访问网站](https://crisious.github.io/novels_toons/) · [novels_toons 仓库](https://github.com/crisious/novels_toons)
 
-### Aeterna Team Bot
+### 产业领域
+
+面向设计自动化与 AI 协作等实际工作效率的工具。
+
+#### PlanBOM
+
+面向机电（MEP）系统的二维/三维建模与物料清单（BOM）工具，支持 DWG/DXF 底图、CSV 导出、Rust 桌面应用及单文件网页版本。`Rust` · `egui` · `WebAssembly`
+
+[PlanBOM 仓库](https://github.com/crisious/planbom)
+
+#### Aeterna Team Bot
 
 将策划、开发、QA 与安全任务分配给不同 AI 角色协作执行的 Discord 机器人。`TypeScript` · `Claude` · `GPT` · `Gemini`
 
