@@ -8,13 +8,14 @@
 
 **Development Team Lead · Industrial AI · Real-Time 3D/XR · Games**
 
-I have been building game clients and real-time 3D software since 2006. I have led Unity and Unreal game work, a VR medical simulation, and a sensor-driven VR indoor cycling game. As Development Team Lead at Metacle, I now work on industrial design automation, simulation, and applied AI software. In my independent projects, I build games and explore collaborative AI-agent workflows.
+I have been building game clients and real-time 3D software since 2006. I have developed games on Gamebryo Engine, and led Unity and Unreal game work, a VR medical simulation, and a sensor-driven VR indoor cycling game. As Development Team Lead at Metacle, I now work on industrial design automation, simulation, and applied AI software. In my independent projects, I build games and explore collaborative AI-agent workflows.
 
 *Against All Odds* · Seoul · M.S. in Information and Communication Engineering, Sungkyunkwan University
 
 <p>
   <img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white" alt="Unity">
   <img src="https://img.shields.io/badge/Unreal%20Engine-0E1128?style=flat-square&logo=unrealengine&logoColor=white" alt="Unreal Engine">
+  <img src="https://img.shields.io/badge/Gamebryo-1F2937?style=flat-square" alt="Gamebryo">
   <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#">
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
   <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
@@ -120,7 +121,7 @@ A zero-build FastAPI + React starter template
 
 ## Tech Stack
 
-- **Game Engines** Unity · Unreal Engine · Godot
+- **Game Engines** Unity · Unreal Engine · Gamebryo · Godot
 - **Languages** C# · C++ · TypeScript · Rust · Lua
 - **XR** OpenXR · AR · VR · MR · sensor integration
 - **AI** MCP · Claude · GPT · Gemini · RAG

@@ -8,13 +8,14 @@
 
 **开发团队负责人 · 工业 AI · 实时 3D/XR · 游戏开发**
 
-自 2006 年起，我一直从事游戏客户端与实时 3D 软件开发，曾主导 Unity·Unreal 游戏、VR 医疗仿真以及传感器联动的 VR 室内骑行游戏的开发。目前在 Metacle 担任开发团队负责人，专注工业设计自动化、仿真与 AI 应用软件；个人项目涵盖游戏开发与多智能体协作工作流。
+自 2006 年起，我一直从事游戏客户端与实时 3D 软件开发，参与过基于 Gamebryo Engine 的游戏开发，并曾主导 Unity·Unreal 游戏、VR 医疗仿真以及传感器联动的 VR 室内骑行游戏的开发。目前在 Metacle 担任开发团队负责人，专注工业设计自动化、仿真与 AI 应用软件；个人项目涵盖游戏开发与多智能体协作工作流。
 
 *Against All Odds* · 首尔 · 成均馆大学 信息通信工程硕士
 
 <p>
   <img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white" alt="Unity">
   <img src="https://img.shields.io/badge/Unreal%20Engine-0E1128?style=flat-square&logo=unrealengine&logoColor=white" alt="Unreal Engine">
+  <img src="https://img.shields.io/badge/Gamebryo-1F2937?style=flat-square" alt="Gamebryo">
   <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#">
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
   <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
@@ -120,7 +121,7 @@
 
 ## 技术栈
 
-- **游戏引擎** Unity · Unreal Engine · Godot
+- **游戏引擎** Unity · Unreal Engine · Gamebryo · Godot
 - **语言** C# · C++ · TypeScript · Rust · Lua
 - **XR** OpenXR · AR · VR · MR · 传感器集成
 - **AI** MCP · Claude · GPT · Gemini · RAG

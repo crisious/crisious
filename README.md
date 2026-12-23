@@ -8,13 +8,14 @@
 
 **개발팀장 · 산업 AI · 실시간 3D/XR · 게임 개발**
 
-2006년부터 게임 클라이언트와 실시간 3D 소프트웨어를 개발해 왔습니다. Unity·Unreal 기반 게임과 VR 의료 시뮬레이션, 센서를 연동한 VR 실내 사이클 게임 개발을 이끌었고, 지금은 메타클 개발팀장으로 산업 설계 자동화·시뮬레이션·AI 응용 기술을 개발합니다. 개인 프로젝트에서는 게임과 AI 에이전트 협업 환경을 만들고 있습니다.
+2006년부터 게임 클라이언트와 실시간 3D 소프트웨어를 개발해 왔습니다. Gamebryo Engine 기반 게임 개발을 거쳐 Unity·Unreal 기반 게임과 VR 의료 시뮬레이션, 센서를 연동한 VR 실내 사이클 게임 개발을 이끌었고, 지금은 메타클 개발팀장으로 산업 설계 자동화·시뮬레이션·AI 응용 기술을 개발합니다. 개인 프로젝트에서는 게임과 AI 에이전트 협업 환경을 만들고 있습니다.
 
 *Against All Odds* · 서울 · 성균관대학교 정보통신공학 석사
 
 <p>
   <img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white" alt="Unity">
   <img src="https://img.shields.io/badge/Unreal%20Engine-0E1128?style=flat-square&logo=unrealengine&logoColor=white" alt="Unreal Engine">
+  <img src="https://img.shields.io/badge/Gamebryo-1F2937?style=flat-square" alt="Gamebryo">
   <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#">
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
   <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
@@ -120,7 +121,7 @@ AI 에이전트 협업, 데이터 분석 및 개발 생산성을 위한 도구�
 
 ## 기술 스택
 
-- **게임 엔진** Unity · Unreal Engine · Godot
+- **게임 엔진** Unity · Unreal Engine · Gamebryo · Godot
 - **언어** C# · C++ · TypeScript · Rust · Lua
 - **XR** OpenXR · AR · VR · MR · 센서 연동
 - **AI** MCP · Claude · GPT · Gemini · RAG
