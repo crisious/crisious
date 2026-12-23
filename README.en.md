@@ -12,7 +12,7 @@ I have been building game clients and real-time 3D software since 2006. As Devel
 
 ## Career & Technical Focus
 
-- **Metacle** — Development Team Lead (Nov 2022–Present). Industrial 3D design automation, simulation, and applied AI software.
+- **[Metacle](https://meta-cle.co.kr/main/index.html#0)** — Development Team Lead (Nov 2022–Present). Industrial 3D design automation, simulation, and applied AI software.
 - **Dankook University** — Former Visiting Professor. Taught Unity/C# XR capstone and healthcare simulation project work. [XR Capstone Design](https://www.biocoss.ac.kr/index.do?majrCd=1000000002&menuId=MENU_001001000000000&operAcplCd=OPE0000296&view=detail) · [K-MOOC Course](https://www.kmooc.kr/view/course/detail/14361)
 - **Team recognition** — Metacle's GenPlant AI placed second in the general track of AI Champion 2026 and received the Minister of Science and ICT Award. [Public announcement](https://www.kingospring.com/36/?bmode=view&idx=177029578)
 
