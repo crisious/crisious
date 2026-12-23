@@ -22,6 +22,8 @@
   <img src="https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white" alt="WebAssembly">
   <img src="https://img.shields.io/badge/OpenXR%20%C2%B7%20VR%20%C2%B7%20AR-0F766E?style=flat-square" alt="OpenXR · VR · AR">
   <img src="https://img.shields.io/badge/Claude%20%C2%B7%20MCP-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude · MCP">
+  <a href="https://openai.com/codex/"><img src="https://img.shields.io/badge/OpenAI%20Codex-111827?style=flat-square" alt="OpenAI Codex"></a>
+  <a href="https://antigravity.google/"><img src="https://img.shields.io/badge/Google%20Antigravity-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google Antigravity"></a>
 </p>
 
 ## キャリアハイライト
@@ -52,7 +54,7 @@
 
 ## 主なプロジェクト
 
-### コンテンツ分野
+### コンテンツ分野 · ゲームと創作
 
 自ら企画・開発したゲームや Web 小説・Webtoon のコンテンツです。
 
@@ -80,9 +82,9 @@ PC ウェブブラウザ向けのリアルタイム半自動バトル RPG です
 
 [サイトを開く](https://crisious.github.io/novels_toons/) · [novels_toons リポジトリ](https://github.com/crisious/novels_toons)
 
-### 産業分野
+### 産業分野 · 設計とエンジニアリング
 
-設計自動化や AI 協働など、実務の生産性を高めるツールです。
+CAD・3D モデリング、建築設備設計の自動化、数量算出のための産業エンジニアリングツールです。
 
 #### PlanBOM
 
@@ -90,14 +92,26 @@ PC ウェブブラウザ向けのリアルタイム半自動バトル RPG です
 
 [PlanBOM リポジトリ](https://github.com/crisious/planbom)
 
+### AI・開発ツール
+
+AI エージェントの協働、データ分析、開発生産性向上のためのツールです。
+
 #### Aeterna Team Bot
 
 企画・開発・QA・セキュリティの各業務を AI ペルソナごとに分担させる Discord ボットです。`TypeScript` · `Claude` · `GPT` · `Gemini`
 
-## ツールと実験
+#### LoL Replay Coach
 
-- [LoL Replay Coach](https://github.com/crisious/Web_LOL_Banpick) · League of Legends の試合記録を Claude と Codex が分担して分析するコーチングダッシュボード
-- [FastAPI Webapp Starter](https://github.com/crisious/fastapi-webapp) · ビルド不要で使える FastAPI + React スターターテンプレート
+League of Legends の試合記録を Claude と Codex が分担して分析するコーチングダッシュボード
+
+[LoL Replay Coach](https://github.com/crisious/Web_LOL_Banpick)
+
+#### FastAPI Webapp Starter
+
+ビルド不要で使える FastAPI + React スターターテンプレート
+
+[FastAPI Webapp Starter](https://github.com/crisious/fastapi-webapp)
+
 
 ## 開発記録
 
@@ -110,5 +124,6 @@ PC ウェブブラウザ向けのリアルタイム半自動バトル RPG です
 - **言語** C# · C++ · TypeScript · Rust · Lua
 - **XR** OpenXR · AR · VR · MR · センサー連携
 - **AI** MCP · Claude · GPT · Gemini · RAG
+- **AI 開発ツール** OpenAI Codex · Google Antigravity
 - **産業・シミュレーション** 3D 可視化 · CAD · 設計自動化 · BOM
 - **エンジニアリング** エンジン最適化 · パフォーマンスプロファイリング · 開発ツール · ビルド自動化 · 自動テスト · CI/CD
