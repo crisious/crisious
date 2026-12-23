@@ -12,7 +12,7 @@
 
 ## 커리어와 기술 관심사
 
-- **메타클 (Metacle)** — 개발팀장 (2022.11~현재). 산업용 3D 설계 자동화, 시뮬레이션 및 AI 응용 소프트웨어.
+- **[메타클 (Metacle)](https://meta-cle.co.kr/main/index.html#0)** — 개발팀장 (2022.11~현재). 산업용 3D 설계 자동화, 시뮬레이션 및 AI 응용 소프트웨어.
 - **단국대학교** — 前 초빙교수. Unity/C# 기반 XR 캡스톤과 의료 시뮬레이션 프로젝트 교육. [XR융합캡스톤디자인](https://www.biocoss.ac.kr/index.do?majrCd=1000000002&menuId=MENU_001001000000000&operAcplCd=OPE0000296&view=detail) · [K-MOOC 강좌](https://www.kmooc.kr/view/course/detail/14361)
 - **팀 성과** — 메타클의 GenPlant AI, 2026 AI Champion 일반트랙 2위 및 과학기술정보통신부 장관상. [공개 발표 자료](https://www.kingospring.com/36/?bmode=view&idx=177029578)
 
