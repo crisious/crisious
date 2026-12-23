@@ -52,37 +52,45 @@
 
 ## 대표 프로젝트
 
-### PlanBOM
+### 컨텐츠 분야
 
-건축·기계·전기 설비(MEP) 평면·3D 작도와 모델 기반 물량표(BOM) 산출 도구입니다. DWG/DXF 밑그림, CSV 출력, Rust 네이티브 앱 및 단일 HTML 웹판을 제공합니다. `Rust` · `egui` · `WebAssembly`
+게임과 웹소설·웹툰처럼 직접 기획하고 개발한 콘텐츠입니다.
 
-[PlanBOM 저장소](https://github.com/crisious/planbom)
-
-### 에테르나 크로니클 · Aeterna Chronicle
+#### 에테르나 크로니클 · Aeterna Chronicle
 
 PC 웹 브라우저용 실시간 반자동 전투 RPG입니다. 마지막 기억술사가 잊힌 기억을 되찾는 여정을 따라갑니다. `TypeScript` · `Phaser`
 
 [에테르나 크로니클 저장소](https://github.com/crisious/aeterna-chronicle-web)
 
-### 다이아몬드 걸즈 리그 · Diamond Girls League
+#### 다이아몬드 걸즈 리그 · Diamond Girls League
 
 신생 구단의 감독이 되어 선수 카드를 스카우트하고 10단계 승강제 리그 정상에 도전하는 방치형 야구 구단 경영 게임입니다. 일러스트 선수 카드 3,617장, 코칭스태프 286종과 응원단 300종을 담았습니다. `Rust` · `WebAssembly`
 
 [웹에서 플레이](https://crisious.github.io/dia-girls-league-site/) · [dia-girls-league-site 저장소](https://github.com/crisious/dia-girls-league-site)
 
-### 나뭇잎 섬 이야기 · Leaf Island Online
+#### 나뭇잎 섬 이야기 · Leaf Island Online
 
 낚시와 채집을 즐기고 집을 꾸미는 브라우저 기반 멀티플레이어 섬 생활 게임입니다. 농장 이야기 퀘스트, 계절 축제, 사막 투기장 관전이 더해졌습니다.
 
 [웹에서 플레이](https://crisious.github.io/everyfarm/) · [everyfarm 저장소](https://github.com/crisious/everyfarm)
 
-### Novels&Toons
+#### Novels&Toons
 
 브라우저 집필실에서 원고를 쓰고 맞춤법을 다듬어 바로 연재하는 개인 웹소설·웹툰 사이트입니다.
 
 [사이트 열기](https://crisious.github.io/novels_toons/) · [novels_toons 저장소](https://github.com/crisious/novels_toons)
 
-### Aeterna Team Bot
+### 산업 분야
+
+설계 자동화와 AI 협업처럼 실무 생산성을 위한 도구입니다.
+
+#### PlanBOM
+
+건축·기계·전기 설비(MEP) 평면·3D 작도와 모델 기반 물량표(BOM) 산출 도구입니다. DWG/DXF 밑그림, CSV 출력, Rust 네이티브 앱 및 단일 HTML 웹판을 제공합니다. `Rust` · `egui` · `WebAssembly`
+
+[PlanBOM 저장소](https://github.com/crisious/planbom)
+
+#### Aeterna Team Bot
 
 기획·개발·QA·보안 작업을 AI 페르소나별로 나누는 Discord 봇입니다. `TypeScript` · `Claude` · `GPT` · `Gemini`
 
