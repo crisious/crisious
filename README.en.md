@@ -1,20 +1,54 @@
+<p align="center">
+  <img src="assets/profile-banner.svg" alt="Banner with wireframe 3D blocks and routed pipes representing real-time 3D, XR and industrial AI" width="100%">
+</p>
+
 # Jeong Youngjun · Crisious
 
 [한국어](README.md) · **English** · [中文](README.zh-CN.md) · [日本語](README.ja.md)
 
 **Development Team Lead · Industrial AI · Real-Time 3D/XR · Games**
 
-I have been building game clients and real-time 3D software since 2006. As Development Team Lead at Metacle, I work on industrial design automation, simulation, and applied AI software. In my independent projects, I build games and explore collaborative AI-agent workflows.
+I have been building game clients and real-time 3D software since 2006. I have led Unity and Unreal game work, a VR medical simulation, and a sensor-driven VR indoor cycling game. As Development Team Lead at Metacle, I now work on industrial design automation, simulation, and applied AI software. In my independent projects, I build games and explore collaborative AI-agent workflows.
 
-*Against All Odds* · Seoul · Sungkyunkwan University
+*Against All Odds* · Seoul · M.S. in Information and Communication Engineering, Sungkyunkwan University
 
-![Night mountain trail leading to a glowing blue portal](assets/profile-banner.jpg)
+<p>
+  <img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white" alt="Unity">
+  <img src="https://img.shields.io/badge/Unreal%20Engine-0E1128?style=flat-square&logo=unrealengine&logoColor=white" alt="Unreal Engine">
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#">
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white" alt="WebAssembly">
+  <img src="https://img.shields.io/badge/OpenXR%20%C2%B7%20VR%20%C2%B7%20AR-0F766E?style=flat-square" alt="OpenXR · VR · AR">
+  <img src="https://img.shields.io/badge/Claude%20%C2%B7%20MCP-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude · MCP">
+</p>
 
-## Career & Technical Focus
+## Career Highlights
 
-- **[Metacle](https://meta-cle.co.kr/main/index.html#0)** — Development Team Lead (Nov 2022–Present). Industrial 3D design automation, simulation, and applied AI software.
-- **Dankook University** — Former Visiting Professor. Taught Unity/C# XR capstone and healthcare simulation project work. [XR Capstone Design](https://www.biocoss.ac.kr/index.do?majrCd=1000000002&menuId=MENU_001001000000000&operAcplCd=OPE0000296&view=detail) · [K-MOOC Course](https://www.kmooc.kr/view/course/detail/14361)
+- **[Metacle](https://meta-cle.co.kr/main/index.html#0)** — Development Team Lead (Nov 2022–Present). Industrial 3D design automation, simulation, and applied AI software. I turn requirements into technical specs and refine the 3D visualization, design-rule, routing, and API validation flows, along with an AI-assisted development environment.
 - **Team recognition** — Metacle's GenPlant AI placed second in the general track of AI Champion 2026 and received the Minister of Science and ICT Award. [Public announcement](https://www.kingospring.com/36/?bmode=view&idx=177029578)
+- **Newbase (뉴베이스)** — Client Lead. Led development of [Medicrew](https://medicrew.me/), a Unity and VR virtual medical simulation program. Newbase received the Best Immersive award in the Industry category at the 2022 Unity Korea Awards.
+- **VirtualTech (버추얼테크)** — Client Team Lead. Led development of a Unity VR indoor cycling game that connects a cadence sensor to the PC to drive the VR experience.
+- **Dankook University** — Former Visiting Professor. Taught Unity/C# XR capstone and healthcare simulation project work. [XR Capstone Design](https://www.biocoss.ac.kr/index.do?majrCd=1000000002&menuId=MENU_001001000000000&operAcplCd=OPE0000296&view=detail) · [K-MOOC Course](https://www.kmooc.kr/view/course/detail/14361)
+- **Shipping and leading** — Shipped PC, mobile, and VR games, and led client teams at XPlanet, Entrance, and VirtualTech and as Client Lead at Newbase before leading development at Metacle. Built and demoed a G-STAR 2007 showcase build.
+
+## Experience
+
+| Period | Company · Role | Focus |
+|---|---|---|
+| 2022 – Present | Metacle · Development Team Lead | Industrial 3D design automation, simulation, applied AI software |
+| 2024 – 2025 | Dankook University · Visiting Professor | XR capstone and healthcare simulation projects in the bio-health program |
+| 2022 | Newbase · Client Lead | Led the Unity VR medical simulation Medicrew; XR medical education, VR nursing simulation |
+| 2021 | VirtualTech · Client Team Lead | Led a sensor-driven VR indoor cycling game; VR home training; built the dev team |
+| 2020 – 2021 | Entrance · Client Team Lead | Developed and shipped DK Mobile; resource and build optimization; asset automation tools |
+| 2019 – 2020 | Astorm (에이스톰) · Client Developer | Unreal Engine 4 mobile content and HUD; engine upgrade; iOS and Android builds |
+| 2018 – 2019 | XPlanet (엑스플레닛) · Client Team Lead | Snack World Versus client and launch; IL2CPP upgrade; memory and frame-rate optimization |
+| 2017 – 2018 | OneImmerse · Client Developer | Lodian VR RPG content, BehaviorTree AI, performance; VR badminton game |
+| 2011 – 2016 | Eyedentity Games · Client Developer | Dungeon Striker engine optimization, build and patch automation; Dragon Nest Legend AI, UI, SDKs |
+| 2008 – 2011 | Mountville (마운트빌) · Client Developer | Keroro Online content, camera, effects, shaders; character tools |
+| 2007 – 2008 | GPAX · Client Developer | DeadSix flight shooter client; terrain rendering optimization; G-STAR 2007 build |
+| 2006 – 2007 | NSA Entertainment · Client Developer | Online social game client; server framework and socket networking |
 
 ## Featured Projects
 
@@ -65,8 +99,8 @@ A Discord bot that splits design, engineering, QA, and security tasks across spe
 ## Tech Stack
 
 - **Game Engines** Unity · Unreal Engine · Godot
-- **Languages** TypeScript · C# · C++ · Rust
-- **XR** OpenXR · AR · VR · MR
-- **AI** MCP · Claude · GPT · Gemini
+- **Languages** C# · C++ · TypeScript · Rust · Lua
+- **XR** OpenXR · AR · VR · MR · sensor integration
+- **AI** MCP · Claude · GPT · Gemini · RAG
 - **Industrial & Simulation** 3D visualization · CAD · design automation · BOM
-- **Development Workflows** Multi-agent collaboration · RAG · automated testing · CI/CD
+- **Engineering** Engine optimization · performance profiling · dev tools · build automation · automated testing · CI/CD

@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Real-Time 3D, XR and Industrial AI">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b16"/><stop offset="0.55" stop-color="#0b1a2e"/><stop offset="1" stop-color="#0f2a40"/></linearGradient>
+<radialGradient id="glow" cx="0.78" cy="0.45" r="0.45"><stop offset="0" stop-color="#22d3ee" stop-opacity="0.22"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity="1"/></linearGradient>
+<mask id="floorMask"><rect x="0" y="210" width="1280" height="110" fill="url(#fade)"/></mask>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+<clipPath id="card"><rect width="1280" height="320" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#card)">
+<rect width="1280" height="320" fill="url(#bg)"/>
+<rect width="1280" height="320" fill="url(#glow)"/>
+<g mask="url(#floorMask)" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1" fill="none">
+<line x1="900" y1="210" x2="-640" y2="320"/>
+<line x1="900" y1="210" x2="-530" y2="320"/>
+<line x1="900" y1="210" x2="-420" y2="320"/>
+<line x1="900" y1="210" x2="-310" y2="320"/>
+<line x1="900" y1="210" x2="-200" y2="320"/>
+<line x1="900" y1="210" x2="-90" y2="320"/>
+<line x1="900" y1="210" x2="20" y2="320"/>
+<line x1="900" y1="210" x2="130" y2="320"/>
+<line x1="900" y1="210" x2="240" y2="320"/>
+<line x1="900" y1="210" x2="350" y2="320"/>
+<line x1="900" y1="210" x2="460" y2="320"/>
+<line x1="900" y1="210" x2="570" y2="320"/>
+<line x1="900" y1="210" x2="680" y2="320"/>
+<line x1="900" y1="210" x2="790" y2="320"/>
+<line x1="900" y1="210" x2="900" y2="320"/>
+<line x1="900" y1="210" x2="1010" y2="320"/>
+<line x1="900" y1="210" x2="1120" y2="320"/>
+<line x1="900" y1="210" x2="1230" y2="320"/>
+<line x1="900" y1="210" x2="1340" y2="320"/>
+<line x1="900" y1="210" x2="1450" y2="320"/>
+<line x1="900" y1="210" x2="1560" y2="320"/>
+<line x1="900" y1="210" x2="1670" y2="320"/>
+<line x1="900" y1="210" x2="1780" y2="320"/>
+<line x1="900" y1="210" x2="1890" y2="320"/>
+<line x1="900" y1="210" x2="2000" y2="320"/>
+<line x1="900" y1="210" x2="2110" y2="320"/>
+<line x1="900" y1="210" x2="2220" y2="320"/>
+<line x1="900" y1="210" x2="2330" y2="320"/>
+<line x1="900" y1="210" x2="2440" y2="320"/>
+<line x1="0" y1="210.0" x2="1280" y2="210.0"/>
+<line x1="0" y1="214.0" x2="1280" y2="214.0"/>
+<line x1="0" y1="219.8" x2="1280" y2="219.8"/>
+<line x1="0" y1="228.2" x2="1280" y2="228.2"/>
+<line x1="0" y1="240.4" x2="1280" y2="240.4"/>
+<line x1="0" y1="258.1" x2="1280" y2="258.1"/>
+<line x1="0" y1="283.7" x2="1280" y2="283.7"/>
+</g>
+<g fill="#e0f2fe">
+<circle cx="790" cy="37" r="1.1" opacity="0.27"/>
+<circle cx="1143" cy="27" r="1.1" opacity="0.28"/>
+<circle cx="920" cy="17" r="0.8" opacity="0.44"/>
+<circle cx="731" cy="109" r="0.6" opacity="0.62"/>
+<circle cx="648" cy="50" r="1.1" opacity="0.51"/>
+<circle cx="604" cy="115" r="0.6" opacity="0.69"/>
+<circle cx="593" cy="165" r="0.8" opacity="0.44"/>
+<circle cx="944" cy="113" r="1.1" opacity="0.62"/>
+<circle cx="688" cy="115" r="1.1" opacity="0.33"/>
+<circle cx="629" cy="138" r="1.1" opacity="0.28"/>
+<circle cx="706" cy="132" r="0.8" opacity="0.60"/>
+<circle cx="891" cy="176" r="0.8" opacity="0.38"/>
+<circle cx="1124" cy="136" r="0.6" opacity="0.29"/>
+<circle cx="773" cy="99" r="0.8" opacity="0.58"/>
+<circle cx="764" cy="186" r="0.6" opacity="0.48"/>
+<circle cx="677" cy="72" r="0.8" opacity="0.44"/>
+<circle cx="1243" cy="24" r="1.1" opacity="0.51"/>
+<circle cx="1182" cy="66" r="1.1" opacity="0.41"/>
+<circle cx="913" cy="153" r="0.6" opacity="0.63"/>
+<circle cx="1231" cy="95" r="1.1" opacity="0.28"/>
+<circle cx="1079" cy="66" r="1.1" opacity="0.70"/>
+<circle cx="1144" cy="61" r="0.8" opacity="0.65"/>
+<circle cx="806" cy="179" r="0.8" opacity="0.33"/>
+<circle cx="643" cy="21" r="0.8" opacity="0.31"/>
+<circle cx="736" cy="80" r="0.8" opacity="0.29"/>
+<circle cx="879" cy="109" r="0.6" opacity="0.62"/>
+<circle cx="1173" cy="60" r="0.8" opacity="0.69"/>
+<circle cx="1045" cy="78" r="0.6" opacity="0.32"/>
+<circle cx="685" cy="52" r="0.6" opacity="0.26"/>
+<circle cx="1150" cy="43" r="0.8" opacity="0.25"/>
+<circle cx="857" cy="76" r="1.1" opacity="0.39"/>
+<circle cx="649" cy="165" r="1.1" opacity="0.54"/>
+<circle cx="1085" cy="92" r="1.1" opacity="0.61"/>
+<circle cx="839" cy="82" r="0.6" opacity="0.47"/>
+<circle cx="844" cy="44" r="0.6" opacity="0.45"/>
+<circle cx="638" cy="118" r="0.6" opacity="0.25"/>
+<circle cx="667" cy="28" r="0.8" opacity="0.53"/>
+<circle cx="610" cy="47" r="0.8" opacity="0.32"/>
+<circle cx="739" cy="73" r="0.8" opacity="0.46"/>
+<circle cx="642" cy="98" r="0.8" opacity="0.47"/>
+</g>
+<polygon points="886.4,70.5 930.6,96.0 886.4,121.5 842.2,96.0" fill="#0e7490" fill-opacity="0.35" stroke="#67e8f9" stroke-opacity="0.9" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="930.6,155.5 886.4,181.0 886.4,121.5 930.6,96.0" fill="#0c4a6e" fill-opacity="0.45" stroke="#67e8f9" stroke-opacity="0.9" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="842.2,155.5 886.4,181.0 886.4,121.5 842.2,96.0" fill="#082f49" fill-opacity="0.55" stroke="#67e8f9" stroke-opacity="0.9" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="1063.1,49.2 1107.2,74.8 1063.1,100.2 1018.9,74.8" fill="#0e7490" fill-opacity="0.35" stroke="#67e8f9" stroke-opacity="0.9" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="1107.2,172.5 1063.1,198.0 1063.1,100.2 1107.2,74.8" fill="#0c4a6e" fill-opacity="0.45" stroke="#67e8f9" stroke-opacity="0.9" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="1018.9,172.5 1063.1,198.0 1063.1,100.2 1018.9,74.8" fill="#082f49" fill-opacity="0.55" stroke="#67e8f9" stroke-opacity="0.9" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="871.7,206.5 912.2,229.9 875.3,251.1 834.9,227.8" fill="#0e7490" fill-opacity="0.35" stroke="#67e8f9" stroke-opacity="0.9" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="912.2,263.9 875.3,285.1 875.3,251.1 912.2,229.9" fill="#0c4a6e" fill-opacity="0.45" stroke="#67e8f9" stroke-opacity="0.9" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="834.9,261.8 875.3,285.1 875.3,251.1 834.9,227.8" fill="#082f49" fill-opacity="0.55" stroke="#67e8f9" stroke-opacity="0.9" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="1063.1,198.0 1103.5,221.4 1063.1,244.8 1022.6,221.4" fill="#0e7490" fill-opacity="0.35" stroke="#67e8f9" stroke-opacity="0.9" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="1103.5,272.4 1063.1,295.8 1063.1,244.8 1103.5,221.4" fill="#0c4a6e" fill-opacity="0.45" stroke="#67e8f9" stroke-opacity="0.9" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="1022.6,272.4 1063.1,295.8 1063.1,244.8 1022.6,221.4" fill="#082f49" fill-opacity="0.55" stroke="#67e8f9" stroke-opacity="0.9" stroke-width="1.2" stroke-linejoin="round"/>
+<polyline points="908.5,130.0 945.3,151.2 1018.9,108.8 1041.0,121.5" fill="none" stroke="#a78bfa" stroke-opacity="0.35" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="908.5,130.0 945.3,151.2 1018.9,108.8 1041.0,121.5" fill="none" stroke="#a78bfa" stroke-width="2" stroke-dasharray="6 10" stroke-linejoin="round" stroke-linecap="round"><animate attributeName="stroke-dashoffset" from="32" to="0" dur="3s" repeatCount="indefinite"/></polyline>
+<circle cx="908.5" cy="130.0" r="4" fill="#a78bfa"><animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="1041.0" cy="121.5" r="4" fill="#a78bfa"><animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/></circle>
+<polyline points="1041.0,117.2 976.2,154.7 1042.4,192.9 1042.4,226.9" fill="none" stroke="#22d3ee" stroke-opacity="0.35" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1041.0,117.2 976.2,154.7 1042.4,192.9 1042.4,226.9" fill="none" stroke="#22d3ee" stroke-width="2" stroke-dasharray="6 10" stroke-linejoin="round" stroke-linecap="round"><animate attributeName="stroke-dashoffset" from="32" to="0" dur="2.4s" repeatCount="indefinite"/></polyline>
+<circle cx="1041.0" cy="117.2" r="4" fill="#22d3ee"><animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="1042.4" cy="226.9" r="4" fill="#22d3ee"><animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/></circle>
+<g fill="none" stroke="#a78bfa" stroke-opacity="0.8" stroke-width="1.1">
+<circle cx="1196" cy="78" r="38"/>
+<ellipse cx="1196" cy="78" rx="13" ry="38"/>
+<ellipse cx="1196" cy="78" rx="26" ry="38"/>
+<ellipse cx="1196" cy="59" rx="32.9" ry="7.2"/>
+<ellipse cx="1196" cy="78" rx="38" ry="8.4"/>
+<ellipse cx="1196" cy="97" rx="32.9" ry="7.2"/>
+<animateTransform attributeName="transform" type="rotate" from="0 1196 78" to="360 1196 78" dur="40s" repeatCount="indefinite"/>
+</g>
+<text x="64" y="92" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" letter-spacing="4" fill="#67e8f9">CRISIOUS · SINCE 2006</text>
+<text x="62" y="150" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="46" font-weight="700" fill="#f8fafc">Real-Time 3D · XR</text>
+<text x="62" y="204" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="46" font-weight="700" fill="url(#accent)">Industrial AI</text>
+<rect x="64" y="226" width="72" height="3" rx="1.5" fill="url(#accent)"/>
+<text x="64" y="262" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#cbd5e1">Development Team Lead · Game Client · VR Simulation · Design Automation</text>
+</g>
+<rect x="0.5" y="0.5" width="1279" height="319" rx="18" fill="none" stroke="#1e3a5f"/>
+</svg>
