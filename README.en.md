@@ -55,6 +55,8 @@ I have been building game clients and real-time 3D software since 2006. I have d
 
 ## Featured Projects
 
+Roles, tech stacks and results for each project are collected on my [portfolio page](https://claude.ai/artifact/RriPFVrw8of7VU8zre6udJ), split into content and industry work.
+
 ### Content · Games & Creative Media
 
 Games and web fiction platforms I designed and built.
