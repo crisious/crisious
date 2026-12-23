@@ -8,13 +8,14 @@
 
 **開発チームリーダー · 産業 AI · リアルタイム 3D/XR · ゲーム開発**
 
-2006 年からゲームクライアントとリアルタイム 3D ソフトウェアを開発してきました。Unity・Unreal のゲーム、VR 医療シミュレーション、センサー連動の VR 室内サイクルゲームの開発をリードし、現在は Metacle の開発チームリーダーとして、産業設計の自動化、シミュレーション、AI 応用ソフトウェアに取り組んでいます。個人プロジェクトではゲームや AI エージェントの協働ワークフローを開発しています。
+2006 年からゲームクライアントとリアルタイム 3D ソフトウェアを開発してきました。Gamebryo Engine ベースのゲーム開発を経て、Unity・Unreal のゲーム、VR 医療シミュレーション、センサー連動の VR 室内サイクルゲームの開発をリードし、現在は Metacle の開発チームリーダーとして、産業設計の自動化、シミュレーション、AI 応用ソフトウェアに取り組んでいます。個人プロジェクトではゲームや AI エージェントの協働ワークフローを開発しています。
 
 *Against All Odds* · ソウル · 成均館大学 情報通信工学 修士
 
 <p>
   <img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white" alt="Unity">
   <img src="https://img.shields.io/badge/Unreal%20Engine-0E1128?style=flat-square&logo=unrealengine&logoColor=white" alt="Unreal Engine">
+  <img src="https://img.shields.io/badge/Gamebryo-1F2937?style=flat-square" alt="Gamebryo">
   <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#">
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
   <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
@@ -120,7 +121,7 @@ League of Legends の試合記録を Claude と Codex が分担して分析す�
 
 ## 技術スタック
 
-- **ゲームエンジン** Unity · Unreal Engine · Godot
+- **ゲームエンジン** Unity · Unreal Engine · Gamebryo · Godot
 - **言語** C# · C++ · TypeScript · Rust · Lua
 - **XR** OpenXR · AR · VR · MR · センサー連携
 - **AI** MCP · Claude · GPT · Gemini · RAG
