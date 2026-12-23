@@ -2,15 +2,27 @@
 
 [한국어](README.md) · **English** · [中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-**Game Development · XR · Multi-Agent AI**
+**Development Team Lead · Industrial AI · Real-Time 3D/XR · Games**
 
-I build game combat systems and XR interactions, and design workflows where AI agents collaborate.
+I have been building game clients and real-time 3D software since 2006. As Development Team Lead at Metacle, I work on industrial design automation, simulation, and applied AI software. In my independent projects, I build games and explore collaborative AI-agent workflows.
 
 *Against All Odds* · Seoul · Sungkyunkwan University
 
 ![Night mountain trail leading to a glowing blue portal](assets/profile-banner.jpg)
 
+## Career & Technical Focus
+
+- **Metacle** — Development Team Lead (Nov 2022–Present). Industrial 3D design automation, simulation, and applied AI software.
+- **Dankook University** — Former Visiting Professor. Taught Unity/C# XR capstone and healthcare simulation project work. [XR Capstone Design](https://www.biocoss.ac.kr/index.do?majrCd=1000000002&menuId=MENU_001001000000000&operAcplCd=OPE0000296&view=detail) · [K-MOOC Course](https://www.kmooc.kr/view/course/detail/14361)
+- **Team recognition** — Metacle's GenPlant AI placed second in the general track of AI Champion 2026 and received the Minister of Science and ICT Award. [Public announcement](https://www.kingospring.com/36/?bmode=view&idx=177029578)
+
 ## Featured Projects
+
+### PlanBOM
+
+A modeling and bill-of-materials (BOM) tool for mechanical, electrical, and plumbing (MEP) systems, with 2D/3D views, DWG/DXF underlays, CSV export, a Rust desktop app, and a single-file web edition. `Rust` · `egui` · `WebAssembly`
+
+[PlanBOM Repository](https://github.com/crisious/planbom)
 
 ### Aeterna Chronicle
 
@@ -20,7 +32,7 @@ A real-time semi-auto combat RPG for PC web browsers, following the last Memory 
 
 ### Diamond Girls League
 
-An idle baseball club management simulation where you take over an expansion team, scout player cards, and climb a 10-tier promotion-and-relegation league. Features 3,617 illustrated cards. `Rust` · `WebAssembly`
+An idle baseball club management simulation where you take over an expansion team, scout player cards, and climb a 10-tier promotion-and-relegation league. Features 3,617 illustrated player cards, 286 coaching staff entries, and 300 cheering squad entries. `Rust` · `WebAssembly`
 
 [Play on Web](https://crisious.github.io/dia-girls-league-site/) · [dia-girls-league-site Repository](https://github.com/crisious/dia-girls-league-site)
 
@@ -43,7 +55,6 @@ A Discord bot that splits design, engineering, QA, and security tasks across spe
 ## Tools & Experiments
 
 - [LoL Replay Coach](https://github.com/crisious/Web_LOL_Banpick) · A League of Legends match coaching dashboard where Claude and Codex split replay analysis
-- [PlanBOM](https://github.com/crisious/planbom) · An engineering aid that extracts bills of materials (BOM) from facility 2D plans and 3D layouts
 - [FastAPI Webapp Starter](https://github.com/crisious/fastapi-webapp) · A zero-build FastAPI + React starter template
 
 ## Dev Notes
@@ -57,3 +68,5 @@ A Discord bot that splits design, engineering, QA, and security tasks across spe
 - **Languages** TypeScript · C# · C++ · Rust
 - **XR** OpenXR · AR · VR · MR
 - **AI** MCP · Claude · GPT · Gemini
+- **Industrial & Simulation** 3D visualization · CAD · design automation · BOM
+- **Development Workflows** Multi-agent collaboration · RAG · automated testing · CI/CD
