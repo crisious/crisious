@@ -113,13 +113,13 @@ AI エージェントの協働、データ分析、開発生産性向上のた�
 
 企画・開発・QA・セキュリティの各業務を AI ペルソナごとに分担させる Discord ボットです。`TypeScript` · `Claude` · `GPT` · `Gemini`
 
-#### ClaudeClaw · DeskRPG
+#### ClaudeClaw
 
 AI エージェントにコード・調査タスクを割り当て、隔離された実行成果物と SHA-256 整合性・検証ログを照合したうえで独立レビュアーの承認により完了させるローカル運用コンソールおよび仮想オフィスです。`TypeScript` · `Node.js` · `PostgreSQL` · `Socket.IO`
 
 #### personal-RAG
 
-個人のファイル・メール・チャット履歴をローカルで索引化して検索・質問できる AutoRAG ベースの個人知識検索ワークスペースです。Rust ランチャーと韓国語メニューを備えています。`TypeScript` · `Rust` · `AutoRAG`
+個人のファイル・メール・チャット履歴をローカルで索引化して検索・質問できる個人知識検索ワークスペースです。Rust ランチャーと韓国語メニューを備えています。`TypeScript` · `Rust`
 
 #### LoL Replay Coach
 

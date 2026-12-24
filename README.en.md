@@ -113,13 +113,13 @@ Tools for AI-agent collaboration, data analysis, and developer productivity.
 
 A Discord bot that splits design, engineering, QA, and security tasks across specialized AI personas. `TypeScript` · `Claude` · `GPT` · `Gemini`
 
-#### ClaudeClaw · DeskRPG
+#### ClaudeClaw
 
 A local operations console and virtual office that assigns coding and research tasks to AI agents, verifies isolated attempt artifacts and SHA-256 integrity logs, and completes work through independent reviewer approval. `TypeScript` · `Node.js` · `PostgreSQL` · `Socket.IO`
 
 #### personal-RAG
 
-A local AutoRAG workspace for indexing and querying personal files, mail, and chat history on your machine, equipped with a Rust launcher and Korean menu support. `TypeScript` · `Rust` · `AutoRAG`
+A local workspace for indexing and querying personal files, mail, and chat history on your machine, equipped with a Rust launcher and Korean menu support. `TypeScript` · `Rust`
 
 #### LoL Replay Coach
 

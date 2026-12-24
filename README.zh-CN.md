@@ -113,13 +113,13 @@
 
 将策划、开发、QA 与安全任务分配给不同 AI 角色协作执行的 Discord 机器人。`TypeScript` · `Claude` · `GPT` · `Gemini`
 
-#### ClaudeClaw · DeskRPG
+#### ClaudeClaw
 
 向 AI 智能体分配代码与调研任务，核验隔离运行产物、SHA-256 完整性哈希与服务端验证日志，并通过独立审核员批准结项的本地运营控制台与虚拟办公室。`TypeScript` · `Node.js` · `PostgreSQL` · `Socket.IO`
 
 #### personal-RAG
 
-在本地对个人文件、邮件与聊天记录建立索引并进行检索问答的 AutoRAG 个人知识工作区，配备 Rust 启动器与韩语菜单。`TypeScript` · `Rust` · `AutoRAG`
+在本地对个人文件、邮件与聊天记录建立索引并进行检索问答的个人知识工作区，配备 Rust 启动器与韩语菜单。`TypeScript` · `Rust`
 
 #### LoL Replay Coach
 
