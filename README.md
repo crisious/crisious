@@ -87,7 +87,17 @@ PC 웹 브라우저용 실시간 반자동 전투 RPG입니다. 마지막 기억
 
 ### 산업 분야 · 설계 및 엔지니어링
 
-CAD·3D 모델링, 설비 설계 자동화 및 물량 산출을 위한 산업 엔지니어링 도구입니다.
+선박·플랜트·건축 설비(MEP)의 3D 모델링, 자동 라우팅·간섭 검토 및 물량 산출을 위한 산업 엔지니어링 도구입니다.
+
+#### ShipCAD.ai
+
+선박의 초기 선체·구획 설계와 저항·복원성 계산부터 3D 블록·강판 네스팅, 의장·전장 계통 검토, 자재 집계(ERM/MTO)까지 한곳에서 수행하는 AI 기반 선박 설계 도구입니다. 실증 벤치마크 선박 7척 검증과 다중 RVM·REV 설비 모델 비교, 데스크톱 및 웹 환경을 지원합니다. `Rust` · `egui` · `WebAssembly`
+
+[ShipCAD-Craft 저장소](https://github.com/crisious/ShipCAD-Craft)
+
+#### PlantRoute Studio
+
+산업·정유 플랜트의 제약 기반 케이블 트레이 경로 탐색, 직각·`A*` 우회 배관 자동 배치와 실시간 간섭 검사, Navisworks(`.nwd`) 3D 참조 모델 판독 및 6대 공종 관계 분석을 브라우저 로컬에서 수행하는 플랜트 라우팅 검토 스튜디오입니다. `TypeScript` · `React` · `Three.js`
 
 #### PlanBOM
 
@@ -102,6 +112,14 @@ AI 에이전트 협업, 데이터 분석 및 개발 생산성을 위한 도구�
 #### Aeterna Team Bot
 
 기획·개발·QA·보안 작업을 AI 페르소나별로 나누는 Discord 봇입니다. `TypeScript` · `Claude` · `GPT` · `Gemini`
+
+#### ClaudeClaw · DeskRPG
+
+AI 에이전트에게 코드·조사 작업을 배정하고 격리된 실행 산출물과 SHA-256 무결성·검증 로그를 대조해 독립 리뷰어 승인으로 완료하는 로컬 운영 콘솔 및 가상 오피스입니다. `TypeScript` · `Node.js` · `PostgreSQL` · `Socket.IO`
+
+#### personal-RAG
+
+개인 파일·메일·대화 기록을 로컬에서 색인하고 질의하는 AutoRAG 기반 개인 지식 검색 워크스페이스입니다. Rust 런처와 한국어 메뉴를 제공합니다. `TypeScript` · `Rust` · `AutoRAG`
 
 #### LoL Replay Coach
 
@@ -128,5 +146,5 @@ AI 에이전트 협업, 데이터 분석 및 개발 생산성을 위한 도구�
 - **XR** OpenXR · AR · VR · MR · 센서 연동
 - **AI** MCP · Claude · GPT · Gemini · RAG
 - **AI 개발 도구** OpenAI Codex · Google Antigravity
-- **산업·시뮬레이션** 3D 시각화 · CAD · 설계 자동화 · BOM
+- **산업·시뮬레이션** 3D 시각화 · CAD · 설계 자동화 · 자동 라우팅 · NWD/RVM · BOM
 - **엔지니어링** 엔진 최적화 · 성능 프로파일링 · 개발 도구 · 빌드 자동화 · 자동 테스트 · CI/CD

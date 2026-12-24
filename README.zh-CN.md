@@ -87,7 +87,17 @@
 
 ### 产业领域 · 设计与工程
 
-面向 CAD、三维建模、机电设计自动化及工程量计算的工业工程工具。
+面向船舶、工厂与建筑机电（MEP）的三维建模、自动布线与碰撞检查及工程量计算的工业工程工具。
+
+#### ShipCAD.ai
+
+覆盖船舶初步船体与舱室建模、阻力与稳性计算、三维分段与钢板套料、舾装与电气系统审查及材料汇总（ERM/MTO）的一体化 AI 船舶设计工具。内置 7 艘基准实证船舶验证与多文件 RVM/REV 模型对比，支持桌面端与网页版。`Rust` · `egui` · `WebAssembly`
+
+[ShipCAD-Craft 仓库](https://github.com/crisious/ShipCAD-Craft)
+
+#### PlantRoute Studio
+
+在浏览器本地运行的工厂布线审查工作室，支持基于约束的电缆桥架路径规划、正交与 `A*` 绕障管道自动布线及实时碰撞检查、Navisworks（`.nwd`）三维参考模型解析与六大专业关联分析。`TypeScript` · `React` · `Three.js`
 
 #### PlanBOM
 
@@ -102,6 +112,14 @@
 #### Aeterna Team Bot
 
 将策划、开发、QA 与安全任务分配给不同 AI 角色协作执行的 Discord 机器人。`TypeScript` · `Claude` · `GPT` · `Gemini`
+
+#### ClaudeClaw · DeskRPG
+
+向 AI 智能体分配代码与调研任务，核验隔离运行产物、SHA-256 完整性哈希与服务端验证日志，并通过独立审核员批准结项的本地运营控制台与虚拟办公室。`TypeScript` · `Node.js` · `PostgreSQL` · `Socket.IO`
+
+#### personal-RAG
+
+在本地对个人文件、邮件与聊天记录建立索引并进行检索问答的 AutoRAG 个人知识工作区，配备 Rust 启动器与韩语菜单。`TypeScript` · `Rust` · `AutoRAG`
 
 #### LoL Replay Coach
 
@@ -128,5 +146,5 @@
 - **XR** OpenXR · AR · VR · MR · 传感器集成
 - **AI** MCP · Claude · GPT · Gemini · RAG
 - **AI 开发工具** OpenAI Codex · Google Antigravity
-- **工业与仿真** 3D 可视化 · CAD · 设计自动化 · BOM
+- **工业与仿真** 3D 可视化 · CAD · 设计自动化 · 自动布线 · NWD/RVM · BOM
 - **工程** 引擎优化 · 性能分析 · 开发工具 · 构建自动化 · 自动化测试 · CI/CD

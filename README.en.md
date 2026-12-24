@@ -87,7 +87,17 @@ A personal web-novel and webtoon platform where you draft manuscripts in a brows
 
 ### Industry · Design & Engineering
 
-Industrial engineering tools for CAD, 3D modeling, MEP design automation, and quantity takeoff.
+Industrial engineering tools for ship, plant, and MEP 3D modeling, automated routing, clash checking, and quantity takeoff.
+
+#### ShipCAD.ai
+
+An AI-assisted ship design tool covering preliminary hull and compartment modeling, resistance and stability calculations, 3D block assembly and steel-plate nesting, outfitting and electrical system review, and material takeoff (ERM/MTO). Includes validation against seven benchmark vessels, multi-file RVM/REV model comparison, and desktop and web builds. `Rust` · `egui` · `WebAssembly`
+
+[ShipCAD-Craft Repository](https://github.com/crisious/ShipCAD-Craft)
+
+#### PlantRoute Studio
+
+A browser-local plant routing studio for constraint-based cable tray routing, orthogonal and `A*` pipe auto-routing with real-time clash checks, built-in Navisworks (`.nwd`) 3D reference model reading, and six-discipline relationship analysis. `TypeScript` · `React` · `Three.js`
 
 #### PlanBOM
 
@@ -102,6 +112,14 @@ Tools for AI-agent collaboration, data analysis, and developer productivity.
 #### Aeterna Team Bot
 
 A Discord bot that splits design, engineering, QA, and security tasks across specialized AI personas. `TypeScript` · `Claude` · `GPT` · `Gemini`
+
+#### ClaudeClaw · DeskRPG
+
+A local operations console and virtual office that assigns coding and research tasks to AI agents, verifies isolated attempt artifacts and SHA-256 integrity logs, and completes work through independent reviewer approval. `TypeScript` · `Node.js` · `PostgreSQL` · `Socket.IO`
+
+#### personal-RAG
+
+A local AutoRAG workspace for indexing and querying personal files, mail, and chat history on your machine, equipped with a Rust launcher and Korean menu support. `TypeScript` · `Rust` · `AutoRAG`
 
 #### LoL Replay Coach
 
@@ -128,5 +146,5 @@ A zero-build FastAPI + React starter template
 - **XR** OpenXR · AR · VR · MR · sensor integration
 - **AI** MCP · Claude · GPT · Gemini · RAG
 - **AI Development Tools** OpenAI Codex · Google Antigravity
-- **Industrial & Simulation** 3D visualization · CAD · design automation · BOM
+- **Industrial & Simulation** 3D visualization · CAD · design automation · automated routing · NWD/RVM · BOM
 - **Engineering** Engine optimization · performance profiling · dev tools · build automation · automated testing · CI/CD
