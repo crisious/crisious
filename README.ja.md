@@ -30,9 +30,9 @@
 ## キャリアハイライト
 
 - **[Metacle](https://meta-cle.co.kr/main/index.html#0)** — 開発チームリーダー（2022 年 11 月〜現在）。産業用 3D 設計自動化、シミュレーション、AI 応用ソフトウェア。要件を技術仕様にまとめ、3D 可視化・設計ルール・ルーティング・API 検証のフローと AI を活用した開発環境を整えています。
-- **チームの受賞** — Metacle の GenPlant AI が 2026 AI Champion 一般部門 2 位、韓国科学技術情報通信部長官賞を受賞。[公開発表](https://www.kingospring.com/36/?bmode=view&idx=177029578)
-- **Newbase（뉴베이스）** — Client Lead。Unity・VR による仮想医療シミュレーション [Medicrew](https://medicrew.me/) の開発をリード。Newbase は 2022 Unity Korea Awards Industry 部門で「Best Immersive（最高没入）賞」を受賞しました。
-- **VirtualTech（버추얼테크）** — クライアントチームリーダー。ケイデンスセンサーと PC を通信で連携させ VR で実現した室内サイクルゲームの開発をリード。
+- **チームの受賞** — Metacle の GenPlant AI が 2026 AI Champion 一般部門 2 位、韓国科学技術情報通信部長官賞を受賞（開発総括を担当）。[公開発表](https://www.kingospring.com/36/?bmode=view&idx=177029578)
+- **Newbase（뉴베이스）** — Client Lead。Unity・VR による仮想医療シミュレーション [Medicrew](https://medicrew.me/) の開発をリード。開発総括とプログラムチームリーダーを務めた NurseBase が 2022 Unity Korea Awards Industry 部門で「Best Immersive（最高没入）賞」を受賞しました。
+- **VirtualTech（버추얼테크）** — クライアントチームリーダー。ケイデンスセンサーと PC を通信で連携させ VR で実現した室内サイクルゲームを一人で開発。
 - **檀国大学校（Dankook University）** — 元招聘教授（Visiting Professor）。Unity/C# を用いた XR キャップストーンと医療シミュレーションのプロジェクト実習を指導。[XR キャップストーン設計](https://www.biocoss.ac.kr/index.do?majrCd=1000000002&menuId=MENU_001001000000000&operAcplCd=OPE0000296&view=detail) · [K-MOOC 講座](https://www.kmooc.kr/view/course/detail/14361)
 - **リリースとリード** — PC・モバイル・VR ゲームをリリースし、XPlanet・Entrance・VirtualTech のクライアントチームリーダー、Newbase の Client Lead を経て開発チームを率いています。2007 年の G-STAR 出展バージョンを自らデモしました。
 
@@ -41,9 +41,9 @@
 | 期間 | 会社 · 役割 | 主な業務 |
 |---|---|---|
 | 2022 – 現在 | Metacle · 開発チームリーダー | 産業用 3D 設計自動化・シミュレーション・AI 応用ソフトウェア |
-| 2024 – 2025 | 檀国大学校 · 招聘教授 | バイオヘルス課程の XR キャップストーン、医療シミュレーション指導 |
+| 2024 – 2026 | 檀国大学校 · 招聘教授 | バイオヘルス課程の XR キャップストーン、医療シミュレーション指導 |
 | 2022 | Newbase · Client Lead | Unity・VR 医療シミュレーション Medicrew の開発リード、XR 医療教育、VR 看護シミュレーション |
-| 2021 | VirtualTech · クライアントチームリーダー | センサー連動 VR 室内サイクルゲームの開発リード、VR ホームトレーニング、開発チーム編成 |
+| 2021 | VirtualTech · クライアントチームリーダー | センサー連動 VR 室内サイクルゲームを一人で開発、VR ホームトレーニング、開発チーム編成 |
 | 2020 – 2021 | Entrance · クライアントチームリーダー | DK Mobile の開発・リリース、リソース・ビルド最適化、アセット自動化ツール |
 | 2019 – 2020 | Astorm（에이스톰）· クライアント開発 | Unreal Engine 4 モバイルコンテンツ・HUD、エンジンアップグレード、iOS・Android ビルド |
 | 2018 – 2019 | XPlanet（엑스플레닛）· クライアントチームリーダー | スナックワールド バーサスのクライアント・リリース、IL2CPP 移行、メモリ・フレーム最適化 |
