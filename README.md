@@ -113,13 +113,13 @@ AI 에이전트 협업, 데이터 분석 및 개발 생산성을 위한 도구�
 
 기획·개발·QA·보안 작업을 AI 페르소나별로 나누는 Discord 봇입니다. `TypeScript` · `Claude` · `GPT` · `Gemini`
 
-#### ClaudeClaw · DeskRPG
+#### ClaudeClaw
 
 AI 에이전트에게 코드·조사 작업을 배정하고 격리된 실행 산출물과 SHA-256 무결성·검증 로그를 대조해 독립 리뷰어 승인으로 완료하는 로컬 운영 콘솔 및 가상 오피스입니다. `TypeScript` · `Node.js` · `PostgreSQL` · `Socket.IO`
 
 #### personal-RAG
 
-개인 파일·메일·대화 기록을 로컬에서 색인하고 질의하는 AutoRAG 기반 개인 지식 검색 워크스페이스입니다. Rust 런처와 한국어 메뉴를 제공합니다. `TypeScript` · `Rust` · `AutoRAG`
+개인 파일·메일·대화 기록을 로컬에서 색인하고 질의하는 개인 지식 검색 워크스페이스입니다. Rust 런처와 한국어 메뉴를 제공합니다. `TypeScript` · `Rust`
 
 #### LoL Replay Coach
 
