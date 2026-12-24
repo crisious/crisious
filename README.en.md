@@ -30,9 +30,9 @@ I have been building game clients and real-time 3D software since 2006. I have d
 ## Career Highlights
 
 - **[Metacle](https://meta-cle.co.kr/main/index.html#0)** — Development Team Lead (Nov 2022–Present). Industrial 3D design automation, simulation, and applied AI software. I turn requirements into technical specs and refine the 3D visualization, design-rule, routing, and API validation flows, along with an AI-assisted development environment.
-- **Team recognition** — Metacle's GenPlant AI placed second in the general track of AI Champion 2026 and received the Minister of Science and ICT Award. [Public announcement](https://www.kingospring.com/36/?bmode=view&idx=177029578)
-- **Newbase (뉴베이스)** — Client Lead. Led development of [Medicrew](https://medicrew.me/), a Unity and VR virtual medical simulation program. Newbase received the Best Immersive award in the Industry category at the 2022 Unity Korea Awards.
-- **VirtualTech (버추얼테크)** — Client Team Lead. Led development of a Unity VR indoor cycling game that connects a cadence sensor to the PC to drive the VR experience.
+- **Team recognition** — Metacle's GenPlant AI placed second in the general track of AI Champion 2026 and received the Minister of Science and ICT Award; I was its development lead. [Public announcement](https://www.kingospring.com/36/?bmode=view&idx=177029578)
+- **Newbase (뉴베이스)** — Client Lead. Led development of [Medicrew](https://medicrew.me/), a Unity and VR virtual medical simulation program. NurseBase, where I was development lead and programming team lead, received the Best Immersive award in the Industry category at the 2022 Unity Korea Awards.
+- **VirtualTech (버추얼테크)** — Client Team Lead. Solo-developed a Unity VR indoor cycling game that connects a cadence sensor to the PC to drive the VR experience.
 - **Dankook University** — Former Visiting Professor. Taught Unity/C# XR capstone and healthcare simulation project work. [XR Capstone Design](https://www.biocoss.ac.kr/index.do?majrCd=1000000002&menuId=MENU_001001000000000&operAcplCd=OPE0000296&view=detail) · [K-MOOC Course](https://www.kmooc.kr/view/course/detail/14361)
 - **Shipping and leading** — Shipped PC, mobile, and VR games, and led client teams at XPlanet, Entrance, and VirtualTech and as Client Lead at Newbase before leading development at Metacle. Built and demoed a G-STAR 2007 showcase build.
 
@@ -41,9 +41,9 @@ I have been building game clients and real-time 3D software since 2006. I have d
 | Period | Company · Role | Focus |
 |---|---|---|
 | 2022 – Present | Metacle · Development Team Lead | Industrial 3D design automation, simulation, applied AI software |
-| 2024 – 2025 | Dankook University · Visiting Professor | XR capstone and healthcare simulation projects in the bio-health program |
+| 2024 – 2026 | Dankook University · Visiting Professor | XR capstone and healthcare simulation projects in the bio-health program |
 | 2022 | Newbase · Client Lead | Led the Unity VR medical simulation Medicrew; XR medical education, VR nursing simulation |
-| 2021 | VirtualTech · Client Team Lead | Led a sensor-driven VR indoor cycling game; VR home training; built the dev team |
+| 2021 | VirtualTech · Client Team Lead | Solo-developed a sensor-driven VR indoor cycling game; VR home training; built the dev team |
 | 2020 – 2021 | Entrance · Client Team Lead | Developed and shipped DK Mobile; resource and build optimization; asset automation tools |
 | 2019 – 2020 | Astorm (에이스톰) · Client Developer | Unreal Engine 4 mobile content and HUD; engine upgrade; iOS and Android builds |
 | 2018 – 2019 | XPlanet (엑스플레닛) · Client Team Lead | Snack World Versus client and launch; IL2CPP upgrade; memory and frame-rate optimization |
